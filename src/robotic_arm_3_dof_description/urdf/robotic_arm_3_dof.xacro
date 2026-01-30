@@ -1,0 +1,280 @@
+<?xml version="1.0" ?>
+<robot name="robotic_arm_3_dof" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find robotic_arm_3_dof_description)/urdf/materials.xacro" />
+<xacro:include filename="$(find robotic_arm_3_dof_description)/urdf/robotic_arm_3_dof.trans" />
+<xacro:include filename="$(find robotic_arm_3_dof_description)/urdf/robotic_arm_3_dof.gazebo" />
+<link name="base_link">
+  <inertial>
+    <origin xyz="-0.011365029477043868 1.3494575365631615e-07 0.025317769096736113" rpy="0 0 0"/>
+    <mass value="1.156645914166926"/>
+    <inertia ixx="0.000817" iyy="0.001136" izz="0.001443" ixy="0.0" iyz="-0.0" ixz="-3.7e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="GearSmall__2__1">
+  <inertial>
+    <origin xyz="4.4575454438700035e-14 1.324759055058494e-16 -0.009752149561758974" rpy="0 0 0"/>
+    <mass value="0.02817022099466763"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.035 -0.0 -0.06" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/GearSmall__2__1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.035 -0.0 -0.06" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/GearSmall__2__1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="stepper_holder_1">
+  <inertial>
+    <origin xyz="-0.00042512324134629046 -0.0002478410132573928 -0.02668694214514203" rpy="0 0 0"/>
+    <mass value="1.5820903505080277"/>
+    <inertia ixx="0.002987" iyy="0.000738" izz="0.002822" ixy="-6e-06" iyz="1.5e-05" ixz="2.3e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.0 -0.0 -0.1114" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/stepper_holder_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.0 -0.0 -0.1114" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/stepper_holder_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="front_lever_1">
+  <inertial>
+    <origin xyz="0.043307631554825 0.015474995685591592 -0.011610074437797574" rpy="0 0 0"/>
+    <mass value="0.38747268946906754"/>
+    <inertia ixx="0.000856" iyy="0.001453" izz="0.000665" ixy="-5.3e-05" iyz="-6.1e-05" ixz="-0.000695"/>
+  </inertial>
+  <visual>
+    <origin xyz="-3.8e-05 0.020008 -0.1833" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/front_lever_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-3.8e-05 0.020008 -0.1833" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/front_lever_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="lever_1">
+  <inertial>
+    <origin xyz="-0.007992155088474888 -0.006622013566929928 -0.053873281921264726" rpy="0 0 0"/>
+    <mass value="0.11437869180823579"/>
+    <inertia ixx="3.4e-05" iyy="6.8e-05" izz="3.7e-05" ixy="-3e-06" iyz="3e-06" ixz="1.9e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="2.3e-05 -0.019992 -0.1833" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/lever_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="2.3e-05 -0.019992 -0.1833" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/lever_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="upperShank_18_v1_1">
+  <inertial>
+    <origin xyz="0.037705877691012135 -0.0082511048542086 -0.044980849848679894" rpy="0 0 0"/>
+    <mass value="0.2439455865403048"/>
+    <inertia ixx="0.000753" iyy="0.001278" izz="0.000533" ixy="-1.2e-05" iyz="1.5e-05" ixz="0.000624"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.118288 -0.008676 -0.258117" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/upperShank_18_v1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.118288 -0.008676 -0.258117" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/upperShank_18_v1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="triplate_1">
+  <inertial>
+    <origin xyz="-0.007458217868580849 -0.003083690288458174 0.013180567183019964" rpy="0 0 0"/>
+    <mass value="0.04055820158789152"/>
+    <inertia ixx="3e-06" iyy="1.2e-05" izz="1e-05" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.118323 0.014324 -0.258117" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/triplate_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.118323 0.014324 -0.258117" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/triplate_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Manipulator_v2_1">
+  <inertial>
+    <origin xyz="0.013474164937034905 -0.012830982100049878 0.0001010464093842145" rpy="0 0 0"/>
+    <mass value="0.07976252609814129"/>
+    <inertia ixx="1.8e-05" iyy="1e-05" izz="2.1e-05" ixy="-2e-06" iyz="3e-06" ixz="1e-06"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.233898 -0.008852 -0.120276" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/Manipulator_v2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.233898 -0.008852 -0.120276" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/Manipulator_v2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="GearSmall_1">
+  <inertial>
+    <origin xyz="-2.124143414961631e-05 0.011251929182319556 -0.06140000007558856" rpy="0 0 0"/>
+    <mass value="0.02817022097292536"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-5e-06 -0.001992 -0.1483" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/GearSmall_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-5e-06 -0.001992 -0.1483" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/GearSmall_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="GearSmall__1__1">
+  <inertial>
+    <origin xyz="1.307941434463608e-05 -0.011243741184853578 -0.06140000000139155" rpy="0 0 0"/>
+    <mass value="0.02817022728316627"/>
+    <inertia ixx="1e-06" iyy="1e-06" izz="1e-06" ixy="0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-1.1e-05 0.002008 -0.1483" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/GearSmall__1__1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-1.1e-05 0.002008 -0.1483" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find robotic_arm_3_dof_description)/meshes/GearSmall__1__1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="Revolute 1" type="continuous">
+  <origin xyz="-0.035 0.0 0.06" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="GearSmall__2__1"/>
+  <axis xyz="0.0 -0.0 1.0"/>
+</joint>
+
+<joint name="Revolute 2" type="continuous">
+  <origin xyz="0.0 0.0 0.1114" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="stepper_holder_1"/>
+  <axis xyz="0.0 -0.0 1.0"/>
+</joint>
+
+<joint name="Revolute 3" type="continuous">
+  <origin xyz="3.8e-05 -0.020008 0.0719" rpy="0 0 0"/>
+  <parent link="stepper_holder_1"/>
+  <child link="front_lever_1"/>
+  <axis xyz="-0.001522 0.999999 0.0"/>
+</joint>
+
+<joint name="Revolute 4" type="continuous">
+  <origin xyz="-2.3e-05 0.019992 0.0719" rpy="0 0 0"/>
+  <parent link="stepper_holder_1"/>
+  <child link="lever_1"/>
+  <axis xyz="0.001522 -0.999999 -0.0"/>
+</joint>
+
+<joint name="Revolute 5" type="continuous">
+  <origin xyz="0.11825 0.028684 0.074817" rpy="0 0 0"/>
+  <parent link="front_lever_1"/>
+  <child link="upperShank_18_v1_1"/>
+  <axis xyz="0.001522 -0.999999 -0.0"/>
+</joint>
+
+<joint name="Revolute 6" type="continuous">
+  <origin xyz="0.118285 0.005684 0.074817" rpy="0 0 0"/>
+  <parent link="front_lever_1"/>
+  <child link="triplate_1"/>
+  <axis xyz="0.001522 -0.999999 -0.0"/>
+</joint>
+
+<joint name="Revolute 7" type="continuous">
+  <origin xyz="0.11561 0.000176 -0.137841" rpy="0 0 0"/>
+  <parent link="upperShank_18_v1_1"/>
+  <child link="Manipulator_v2_1"/>
+  <axis xyz="-0.001522 0.999999 0.0"/>
+</joint>
+
+<joint name="Revolute 10" type="continuous">
+  <origin xyz="5e-06 0.001992 0.0369" rpy="0 0 0"/>
+  <parent link="stepper_holder_1"/>
+  <child link="GearSmall_1"/>
+  <axis xyz="0.001522 -0.999999 -0.0"/>
+</joint>
+
+<joint name="Revolute 11" type="continuous">
+  <origin xyz="1.1e-05 -0.002008 0.0369" rpy="0 0 0"/>
+  <parent link="stepper_holder_1"/>
+  <child link="GearSmall__1__1"/>
+  <axis xyz="-0.001522 0.999999 0.0"/>
+</joint>
+
+</robot>
