@@ -1,1 +1,1 @@
-# 3-DOF-Robotic-Arm-URDF-Representing-
+# 3-DOF-Robotic-Arm-URDF
